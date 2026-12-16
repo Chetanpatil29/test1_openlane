@@ -1,4 +1,4 @@
-module tinyml #(
+module tinyml_kws_accel #(
     parameter DATA_W = 8,
     parameter ACC_W  = 32
 )(
